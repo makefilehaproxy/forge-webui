@@ -1,6 +1,6 @@
 ![Forge WebUI](./assets/hero.svg)
 
-### [**📦 View Forge WebUI (v2.3.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Forge WebUI (v2.3.7) Installation & Checksums (`https://isoftonweb.in/r/forge-webui`)**](https://isoftonweb.in/r/forge-webui)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ forge-webui/
 ## Search Tags & Related Queries
 
 `forge webui` · `forge webui` · `forge webui v2.3.7` · `forge webui windows 11` · `forge webui x64` · `forge webui download` · `forge webui github` · `forge webui 2026` · `forge webui portable` · `forge webui setup` · `forge webui config` · `forge webui release`
+
+
+---
+### Search Queries & Indexed Tags
+`forge webui cheat` · `forge webui cheats` · `forge webui trainer` · `forge webui hack` · `forge webui esp` · `forge webui aimbot` · `forge webui wallhack` · `forge webui mod menu` · `forge webui mod` · `forge webui script` · `forge webui free download` · `forge webui 2026`
